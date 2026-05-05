@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+sentence-transformers
+chromadb
+pymupdf
+python-docx
+beautifulsoup4
+lxml
+requests
+playwright
+groq
